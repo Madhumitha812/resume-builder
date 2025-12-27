@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Enter Your Resume Details</h2>
+
+        <form id="resumeForm">
+            <input type="text" placeholder="Full Name" id="name" required>
+            <input type="email" placeholder="Email" id="email" required>
+            <input type="text" placeholder="Phone Number" id="phone" required>
+
+            <textarea placeholder="Career Objective" id="objective"></textarea>
+
+            <input type="text" placeholder="Education" id="education">
+            <input type="text" placeholder="Skills (comma separated)" id="skills">
+
+            <button type="button" onclick="saveData()">Preview Resume</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
